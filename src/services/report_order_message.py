@@ -119,7 +119,7 @@ class ReportOrderMessage:
     def _get_prescription(self, row):
         if not self.text_prescription:
             self.text_prescription = (
-                "*Виведено в розпорядження командира військової частини А4862:* \n"
+                f"*Виведено в розпорядження командира військової частини {row.iloc[5]}:* \n"
             )
 
         person_id, _ = row.iloc[55].split("_")
